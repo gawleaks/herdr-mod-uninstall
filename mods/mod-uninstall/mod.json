@@ -1,0 +1,6 @@
+{
+  "place": "none",
+  "title": "Uninstall mod",
+  "overlay": { "kind": "dialog", "width": 0.5, "height": 0.6 },
+  "palette": [{ "title": "Uninstall mod", "command": "mod.open", "args": { "name": "mod-uninstall" }, "words": "remove delete mods" }]
+}

@@ -1,0 +1,10 @@
+{
+  "installed": "2026-12-05",
+  "source": "local",
+  "remove": ["mods/mod-uninstall/"],
+  "keys_added": {},
+  "keys_replaced": {},
+  "outside_data": [
+    "the \"Mod install and uninstall\" section in AGENTS.local.md (delete the file if nothing else is in it)"
+  ]
+}
