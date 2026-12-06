@@ -1,6 +1,6 @@
 {
   "installed": "2026-12-05",
-  "source": "local",
+  "source": "herdr.dev/mods/gawleaks/mod-uninstall",
   "remove": ["mods/mod-uninstall/"],
   "keys_added": {},
   "keys_replaced": {},
