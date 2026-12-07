@@ -78,7 +78,7 @@ export default class Uninstall extends View {
   render(cx) {
     const t = theme();
     const button = (id, label, primary, onClick) =>
-      h_flex().id(id).h(32).px(14).items_center().rounded(8).border_1().border_color(primary ? t.solid : t.input)
+      h_flex().id(id).h(36).px(14).items_center().rounded(8).border_1().border_color(primary ? t.solid : t.input)
         .bg(primary ? t.solid : t.raised).text_color(primary ? t.solid_foreground : t.foreground)
         .cursor_pointer().hover((s) => s.opacity(0.88)).on_click((_e, cx) => onClick(cx)).child(label);
     const section = (title, lines) => lines.length === 0 ? null : v_flex().gap(2)
@@ -123,11 +123,11 @@ export default class Uninstall extends View {
         this.close();
         cx.stop_propagation();
       })
-      .size_full().min_h(0).p(18).gap(12).rounded(8).bg(t.popover).text_size(13)
+      .size_full().min_h(0).p(18).gap(12).rounded(8).bg(t.popover).text_size(16)
       .child(h_flex().items_center()
-        .child(div().flex_1().text_size(15).font_semibold().text_color(t.foreground).child(this.sel ? `Uninstall ${this.sel.name}?` : "Uninstall mod"))
-        .child(div().text_size(11).text_color(t.dim).child("Esc")))
+        .child(div().flex_1().text_size(22).font_semibold().text_color(t.foreground).child(this.sel ? `Uninstall ${this.sel.name}?` : "Uninstall mod"))
+        .child(div().text_size(12).text_color(t.dim).child("Esc")))
       .child(div().id("uninstall-body").flex_1().min_h(0).overflow_y_scrollbar().child(body))
-      .child(h_flex().justify_end().gap(8).text_size(12).children(buttons));
+      .child(h_flex().justify_end().gap(8).text_size(14).children(buttons));
   }
 }
